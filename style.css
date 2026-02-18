@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #1C1C1C;
+  background-color: #F5F8FF;
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #1C1C1C;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #0A74DA;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero h1 {
+  font-size: 2.8em;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #0A74DA;
+}
+
+.hero h2 {
+  font-size: 1.2em;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.produto-img {
+  max-width: 400px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.btn-cta {
+  background-color: #FF7043;
+  color: white;
+  padding: 14px 32px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.3s;
+}
+
+.btn-cta:hover {
+  background-color: #e85a2d;
+}
+
+.benefits {
+  padding: 60px 10%;
+  background-color: #ffffff;
+}
+
+.benefits h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+}
+
+.benefits ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.benefits li {
+  background: #F5F8FF;
+  padding: 20px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.benefits i {
+  color: #0A74DA;
+  margin-right: 10px;
+}
+
+.testimonials {
+  padding: 60px 10%;
+}
+
+.testimonials h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border-left: 5px solid #0A74DA;
+  padding: 20px;
+  border-radius: 6px;
+  max-width: 400px;
+  flex: 1;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.cta-final {
+  text-align: center;
+  padding: 60px 10%;
+  background-color: #0A74DA;
+  color: white;
+}
+
+.cta-final h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.cta-final .btn-cta {
+  background-color: #FF7043;
+}
+
+.cta-final .btn-cta:hover {
+  background-color: #e85a2d;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px 10%;
+  background-color: #ffffff;
+  font-size: 0.9em;
+  color: #666;
+}
